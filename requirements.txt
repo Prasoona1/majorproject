@@ -1,0 +1,10 @@
+streamlit
+opencv-python-headless
+pytesseract
+pillow
+numpy
+pandas
+scikit-learn
+qrcode
+reportlab
+requests
